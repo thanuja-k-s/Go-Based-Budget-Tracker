@@ -1,0 +1,5 @@
+ID,Amount,Category,Date,Type
+0,100.00,salary,2025-12-03,income
+1,10.00,purshace,2025-12-03,expense
+2,50.00,gas,2025-12-03,expense
+3,4.00,gift,2025-12-03,income
